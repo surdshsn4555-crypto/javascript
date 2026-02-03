@@ -1,5 +1,5 @@
-const num1 = 5;
-const num2 = 3;
+const num1 = 6;
+const num2 = 7;
 
 // add two numbers
 const sum = num1 + num2;
